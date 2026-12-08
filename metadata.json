@@ -1,0 +1,6 @@
+{
+  "name": "OffGrid Forge",
+  "description": "Offline, zero-telemetry Android image generation studio with local ONNX Runtime diffusion, OGAM loopback IPC support, low-RAM stage eviction, and local model weight management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

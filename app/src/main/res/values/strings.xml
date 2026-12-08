@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">OffGrid Forge</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_models">Models</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_system">System</string>
+
+    <string name="studio_header_subtitle">LOCAL UNCENSORED DIFFUSION</string>
+    <string name="studio_prompt_label">Prompt</string>
+    <string name="studio_prompt_placeholder">Describe what to forge — passed raw with zero content filters…</string>
+    <string name="studio_negative_label">Negative Prompt</string>
+    <string name="studio_negative_placeholder">Artifacts or traits to exclude (optional)…</string>
+    <string name="studio_forge_button">Forge Image</string>
+    <string name="studio_abort_button">Abort</string>
+    <string name="studio_parameters_title">Inference Parameters</string>
+    <string name="studio_no_model_title">No Local Weights Active</string>
+    <string name="studio_no_model_body">Import an ONNX diffusion bundle from device storage, download weights via direct URL, or connect to a local 127.0.0.1 OGAM / local-dream daemon.</string>
+    <string name="studio_open_models_cta">Open Model Manager</string>
+    <string name="studio_configure_ipc_cta">Configure Loopback IPC</string>
+
+    <string name="models_header_title">Model Weights</string>
+    <string name="models_header_subtitle">ON-DEVICE SANDBOXED STORAGE</string>
+    <string name="models_import_folder">Import Folder</string>
+    <string name="models_import_archive">Import ZIP / ONNX</string>
+    <string name="models_download_url">Direct URL</string>
+    <string name="models_empty_title">Weight Vault Empty</string>
+    <string name="models_empty_body">Drop a local Stable Diffusion ONNX directory (text_encoder, unet, vae_decoder) or a ZIP archive into private storage. Zero cloud sync, zero storage permissions required.</string>
+    <string name="models_airgap_blocked">Air-Gap Lock is active. Disable it temporarily in System to fetch weights from a direct URL.</string>
+
+    <string name="vault_header_title">Private Vault</string>
+    <string name="vault_header_subtitle">SANDBOXED DARKROOM • .NOMEDIA PROTECTED</string>
+    <string name="vault_search_placeholder">Filter by prompt, seed, or model…</string>
+    <string name="vault_empty_title">No Forged Images Yet</string>
+    <string name="vault_empty_body">All generated artwork stays strictly inside private app storage until you explicitly export a copy to Photos.</string>
+    <string name="vault_export_photos">Export to Photos</string>
+    <string name="vault_reuse_recipe">Reuse Recipe</string>
+    <string name="vault_delete_image">Shred</string>
+
+    <string name="system_header_title">Hardware &amp; Privacy</string>
+    <string name="system_header_subtitle">ZERO-TELEMETRY CONTROL PLANE</string>
+    <string name="system_airgap_title">Air-Gap Network Lock</string>
+    <string name="system_airgap_desc">Blocks all external HTTP/HTTPS requests app-wide. Permits only local 127.0.0.1 loopback IPC.</string>
+    <string name="system_stage_unload_title">Aggressive Stage RAM Eviction</string>
+    <string name="system_stage_unload_desc">Unloads CLIP before UNet and UNet before VAE. Cuts peak RAM by ~60% on low-power devices.</string>
+    <string name="system_nnapi_title">NNAPI Hardware Delegation</string>
+    <string name="system_nnapi_desc">Routes supported ONNX operators to mobile NPU/DSP accelerators when available.</string>
+    <string name="system_wipe_vault">Wipe Vault &amp; Temp Cache</string>
+</resources>
